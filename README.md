@@ -35,7 +35,7 @@ Senior UI / Front-End Engineer & Certified Professional Scrum Master with over a
 ## Currently Working On
 
 - [Job Hunt Tracker](https://tracker.lizbrown5280.com/) (Vue 3 & TypeScript): Building an alpha web app to organize positions, recruiters, and application progress in one place—while actively interviewing for Senior UI / Front-End Engineer and Scrum Master roles.
-- [Deal & Count](https://dealandcount.lizbrown5280.com/) (Scorekeeping App): Rewriting a Vue 3 (Composition API) and TypeScript scorekeeping app with reusable scoring flows for both team-based incremental games and individual rounds, designed to convert from a Progressive Web App (PWA) to Android.
+- [Deal & Count](https://dealandcount.lizbrown5280.com/) (Live & Public PWA): Mobile-first, offline-capable card game scorepad built with Vue 3 (Composition API, <script setup>), TypeScript, Pinia, Vue Router, Tailwind CSS v4, Vitest, and Playwright. Runs on ACE, a configurable scorepad engine where games like Swipe work as presets alongside a dedicated Canasta mode, with local-only localStorage persistence and bundled offline release notes.
 - Goal-Tracking App (New Project): Designing a new project focused on helping people set, track, and follow through on everyday goals.
 
 ## 📫 How to reach me:
